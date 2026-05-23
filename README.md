@@ -1,4 +1,4 @@
-```md
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:1e3a8a&text=Thant%20Zaw&fontColor=ffffff&fontSize=48&fontAlignY=35&desc=Full-Stack%20Developer&descAlignY=55&animation=fadeIn"/>
