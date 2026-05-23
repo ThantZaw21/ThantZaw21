@@ -120,9 +120,20 @@
 
 # 🧩 CURRENT FOCUS
 
-```txt
 → System Design & Scalable Architecture
 → Backend Performance Optimization
 → Modern Frontend UX/UI Systems
 → Real-world Full-Stack Applications
 → Cloud-ready Docker workflows
+# 🌌 FINAL SIGNATURE
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="90"/>
+
+### “I don’t just write code — I design systems that scale.”
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:8b5cf6,100:050816"/>
+</div>
