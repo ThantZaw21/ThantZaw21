@@ -1,21 +1,34 @@
 
 <div align="center">
 
-<!-- 🌌 HERO HEADER (STRONG + MODERN + DYNAMIC) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f172a,30:1e3a8a,60:6366f1,100:a855f7&text=THANT%20ZAW&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descSize=18&descAlignY=60&animation=fadeIn"/>
+<!-- 🌌 PREMIUM HERO HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0b1220,30:1e293b,60:3b82f6,100:8b5cf6&text=THANT%20ZAW&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=FULL-STACK%20SOFTWARE%20ENGINEER&descSize=18&descAlignY=60"/>
 
-<!-- ⚡ FLOATING TYPING -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=700&color=60A5FA&center=true&vCenter=true&width=850&lines=I+build+modern+web+systems+with+clean+architecture;Scalable+APIs+%7C+Beautiful+UIs+%7C+Fast+Performance;Laravel+%7C+React+%7C+Vue+%7C+.NET+Developer;Turning+ideas+into+real+products" />
+<!-- ⚡ SMART TYPING -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=800&color=60A5FA&center=true&vCenter=true&width=900&lines=Building+scalable+web+systems+and+APIs;Clean+Architecture+%7C+Performance+%7C+Modern+UI;Laravel+%7C+React+%7C+Vue+%7C+.NET+Developer;Turning+complex+problems+into+simple+solutions" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=ThantZaw21&label=PROFILE+VISITS&color=a855f7&style=flat-square"/>
+<!-- 👁 VISITOR -->
+<img src="https://komarev.com/ghpvc/?username=ThantZaw21&label=PROFILE+VIEWS&color=3b82f6&style=flat-square"/>
 
 </div>
 
 ---
 
-# ⚡ WHAT I BUILD (NOW WITH VISUAL MOTION)
+# 🚀 ABOUT ME
+
+> I build **real-world systems**, not just projects.
+
+- 🧠 Focused on scalable backend architecture
+- ⚡ Strong in Laravel, React, Vue, .NET
+- 🐳 Docker & modern DevOps workflows
+- 🧩 Passionate about system design & clean code
+- 📈 Always improving performance & structure
+
+---
+
+# 🧠 WHAT I BUILD
 
 <div align="center">
 
@@ -23,17 +36,18 @@
 
 </div>
 
-### 🚀 I specialize in building:
+### 💡 Core Expertise
 
-- 🧠 Smart backend systems (Laravel / .NET APIs)
-- ⚡ Fast & responsive frontend apps (React / Vue)
-- 🐳 Docker-based development environments
-- 📡 RESTful APIs & system architecture
-- 🎯 Scalable real-world business applications
+✔ Backend APIs (Laravel / .NET)  
+✔ Modern Frontend Systems (React / Vue)  
+✔ Admin Dashboards & Business Systems  
+✔ REST API Design & Integration  
+✔ Dockerized Development Environments  
+✔ Scalable Architecture & Clean Code Principles  
 
 ---
 
-# 🛠️ TECH STACK
+# 🛠 TECH STACK
 
 <div align="center">
 
@@ -43,7 +57,7 @@
 
 ---
 
-# 🚀 FEATURED PROJECTS (VISUAL STYLE)
+# 💼 FEATURED WORK (REAL-WORLD FOCUS)
 
 <div align="center">
 
@@ -51,29 +65,29 @@
 
 </div>
 
-### 💼 Real Systems I Built
+### 🏗 Engineering Projects
 
-🔥 **School Management System**  
-→ Laravel + MySQL + Role-based system
+🚀 **School Management System**  
+→ Laravel + MySQL + Role-based access + admin workflow system
 
-⚡ **Admin Dashboard Platform**  
-→ Vue + API integration + responsive UI
+📊 **Enterprise Dashboard UI**  
+→ Vue + REST API + responsive data visualization system
 
-🐳 **Dockerized API System**  
-→ .NET Microservices + container workflow
+🐳 **Dockerized API Platform**  
+→ .NET Microservices + container-based architecture
 
-📁 **MVC Media Library System**  
-→ PHP clean architecture + modular design
+📚 **Media Library Management System**  
+→ PHP MVC + clean modular architecture design
 
 ---
 
-# 📊 GITHUB PERFORMANCE
+# 📊 PERFORMANCE OVERVIEW
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=ThantZaw21&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ThantZaw21&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThantZaw21&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThantZaw21&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/>
 
@@ -83,13 +97,25 @@
 
 ---
 
-# 📈 CODING ACTIVITY FLOW
+# 📈 ACTIVITY INSIGHTS
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ThantZaw21&theme=react-dark&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ThantZaw21&theme=github-compact&hide_border=true"/>
 
 </div>
+
+---
+
+# 🧩 CURRENT FOCUS
+
+```txt id="focus_block"
+→ System Design & Scalable Architecture
+→ Backend Performance Optimization
+→ Modern Frontend UX/UI Systems
+→ Real-world Full-Stack Applications
+→ Cloud-ready Docker workflows
+````
 
 ---
 
@@ -98,7 +124,7 @@
 <div align="center">
 
 <a href="mailto:thantzaw215204@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Connect-6366f1?style=for-the-badge&logo=gmail"/>
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-3b82f6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/ThantZaw21">
@@ -109,15 +135,17 @@
 
 ---
 
-# 🌌 FOOTER (ANIMATED FINISH)
+# 🌌 FINAL SIGNATURE
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="120"/>
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="90"/>
 
-### ✨ “I don’t just write code — I engineer systems that scale.”
+### “I don’t just write code — I design systems that scale.”
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:a855f7,100:0f172a&section=footer"/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:8b5cf6,100:0b1220"/>
 
 </div>
 ```
