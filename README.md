@@ -1,57 +1,58 @@
+
 <div align="center">
 
-<!-- 🌊 Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e3a8a,100:9333ea&text=Thant%20Zaw&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&animation=fadeIn" />
+<!-- 🌌 MODERN HERO HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:0f172a,50:1e293b,100:4f46e5&text=Thant%20Zaw&fontColor=ffffff&fontSize=55&fontAlignY=40&desc=Full-Stack%20Engineer%20%7C%20Software%20Developer&descAlignY=65"/>
 
-<!-- ⚡ Animated Typing -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;Laravel+%7C+React+%7C+Vue+Specialist;.NET+Backend+Engineer;Docker+%7C+MySQL+%7C+System+Design;Building+Scalable+Real-World+Apps" />
+<!-- ⚡ CLEAN MODERN TYPING -->
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=900&color=60A5FA&center=true&vCenter=true&width=750&lines=Full-Stack+Web+Developer;Laravel+%7C+React+%7C+Vue+Engineer;.NET+Backend+Developer;Building+Scalable+Systems+and+APIs" />
 
-<!-- 👁 Profile views -->
-<img src="https://komarev.com/ghpvc/?username=ThantZaw21&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge"/>
+<br/>
+
+<!-- 👁 VISITOR -->
+<img src="https://komarev.com/ghpvc/?username=ThantZaw21&label=PROFILE+VISITS&color=4f46e5&style=flat-square"/>
 
 </div>
 
 ---
 
-# ⚡ ABOUT ME (ENGINEER MODE)
+# 🧠 ENGINEERING PROFILE
 
 ```js
-const developer = {
-  name: "Thant Zaw",
+const ThantZaw = {
   role: "Full-Stack Developer",
-  stack: ["Laravel", "React", "Vue", ".NET"],
+  focus: "Scalable Web Systems",
+  backend: ["Laravel", ".NET"],
+  frontend: ["React", "Vue"],
   database: ["MySQL"],
   devops: ["Docker", "Git"],
-  focus: "Scalable System Design",
-  mindset: "Build fast. Optimize later. Scale always."
+  architecture: "Clean + Modular + Maintainable",
 };
 ````
 
 ---
 
-# 🧠 ANIMATED SKILL FLOW
+# ⚙️ TECH STACK
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,react,vue,dotnet,mysql,docker,git,github,vscode&perline=5" />
-
-<br/>
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,react,vue,dotnet,mysql,docker,git,github,vscode" />
 
 </div>
 
 ---
 
-# 📊 LIVE GITHUB VISUALS
+# 📊 GITHUB PERFORMANCE
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ThantZaw21&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=ThantZaw21&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThantZaw21&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThantZaw21&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<br/>
+</div>
+
+<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=ThantZaw21&theme=tokyonight&hide_border=true"/>
 
@@ -59,48 +60,44 @@ const developer = {
 
 ---
 
-# 🔥 CONTRIBUTION MOTION
+# 🚀 PROJECT HIGHLIGHTS
+
+* 🏫 School Management System — Laravel + MySQL
+* 📊 Admin Dashboard — Vue + API Integration
+* 🐳 Docker API System — .NET Microservice
+* 📁 Media Library MVC — PHP Clean Architecture
+
+---
+
+# 📈 ACTIVITY INSIGHTS
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ThantZaw21&theme=react-dark&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ThantZaw21&theme=github-compact&hide_border=true"/>
 
 </div>
 
 ---
 
-# 🚀 FEATURED PROJECTS
-
-* 🏫 School Management System — Laravel + MySQL
-* 📊 Dashboard UI — Vue + API Integration
-* 🐳 Dockerized API — .NET Microservice
-* 📁 Media Library MVC — PHP Structured App
-
----
-
-# 🌐 CONNECT WITH ME (GLOW MODE)
+# 🌐 CONNECT
 
 <div align="center">
 
 <a href="mailto:thantzaw215204@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-ME-0ea5e9?style=for-the-badge&logo=gmail"/>
+  <img src="https://img.shields.io/badge/Email-Contact-4f46e5?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/ThantZaw21">
-  <img src="https://img.shields.io/badge/GITHUB-PROFILE-1f2937?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github"/>
 </a>
 
 </div>
 
 ---
 
-# ✨ FINAL MOTIVATION
-
 <div align="center">
 
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="250"/>
-
-### “Code is not just written — it is engineered.”
+### “I don’t just build websites — I build scalable systems.”
 
 </div>
 ```
