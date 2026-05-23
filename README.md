@@ -1,61 +1,48 @@
-````md
+```md
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Thant%20Zaw&fontAlign=50&fontAlignY=40&color=0:0ea5e9,100:9333ea&fontColor=ffffff&fontSize=55&desc=Full-Stack%20Developer&descAlignY=60&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:1e3a8a&text=Thant%20Zaw&fontColor=ffffff&fontSize=48&fontAlignY=35&desc=Full-Stack%20Developer&descAlignY=55&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=PHP+%7C+Laravel+Developer;Vue+%7C+React+Frontend+Engineer;.NET+Backend+Developer;Docker+%7C+MySQL+Enthusiast;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Laravel+%7C+React+%7C+Vue+Developer;.NET+Backend+Engineer;Building+Scalable+Web+Applications" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=ThantZaw21&label=Profile%20Views&color=0ea5e9&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=ThantZaw21&label=Profile%20Views&color=2563eb&style=flat-square"/>
 
 </div>
 
 ---
 
-# 🧊 About Me
+## 👨‍💻 About Me
 
-```js
-const thantZaw = {
-    role: "Full-Stack Developer",
-    backend: ["PHP", "Laravel", ".NET"],
-    frontend: ["Vue", "React"],
-    database: ["MySQL"],
-    devops: ["Docker", "Git"],
-    currentlyLearning: ["Clean Architecture", "Scalable Systems"],
-    mindset: "Build real systems, not just projects"
-};
-````
+Full-Stack Developer focused on building scalable and maintainable web applications.  
+Passionate about clean architecture, backend systems, and modern frontend development.
+
+- 💻 Backend Development with PHP, Laravel, and .NET
+- ⚛️ Frontend Development using React and Vue
+- 🐳 Docker-based development workflows
+- 🧠 Strong interest in system design and software architecture
+- 🚀 Continuously learning and improving
+
+---
+
+## 🛠 Tech Stack
 
 <div align="center">
 
-⚡ Passionate about modern web applications
-🚀 Focused on performance & clean architecture
-🧠 Problem solving + scalable backend systems
-🐳 Docker workflows & API development
-🎯 Constantly improving every day
+<img src="https://skillicons.dev/icons?i=php,laravel,react,vue,dotnet,mysql,docker,git,github,vscode" />
 
 </div>
 
 ---
 
-# 🛠️ Tech Stack
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,vue,react,dotnet,mysql,docker,git,github,vscode" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ThantZaw21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000"/>
 
-</div>
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ThantZaw21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThantZaw21&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThantZaw21&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000"/>
 
 <br/>
 
@@ -65,47 +52,18 @@ const thantZaw = {
 
 ---
 
-# 🏆 GitHub Trophies
+## 🚀 Featured Projects
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ThantZaw21&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</div>
-
----
-
-# 🚀 Featured Projects
-
-<div align="center">
-
-| 🚀 Project               | 🛠️ Tech        |
-| ------------------------ | --------------- |
-| School Management System | Laravel + MySQL |
-| Dashboard UI             | Vue + REST API  |
-| Dockerized API           | .NET + Docker   |
-| Media Library MVC        | PHP MVC         |
-
-</div>
+| Project | Description |
+|---|---|
+| School Management System | Laravel-based management platform with MySQL |
+| Dashboard UI | Modern frontend dashboard with API integration |
+| Dockerized API | .NET API containerized using Docker |
+| Media Library MVC | PHP MVC structured web application |
 
 ---
 
-# 🔥 Current Focus
-
-<div align="center">
-
-```txt
-Building scalable backend systems
-Improving frontend UI/UX
-Learning advanced architecture patterns
-Creating real-world full-stack applications
-```
-
-</div>
-
----
-
-# 📈 Contribution Graph
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -115,35 +73,25 @@ Creating real-world full-stack applications
 
 ---
 
-# 🌐 Connect With Me
+## 🌐 Connect With Me
 
 <div align="center">
 
 <a href="mailto:thantzaw215204@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact%20Me-e11d48?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/ThantZaw21">
-  <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-# ⚡ Philosophy
-
 <div align="center">
 
-> “I don’t just write code — I build systems that solve problems.”
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0ea5e9,100:9333ea"/>
+### “Building clean and scalable solutions through code.”
 
 </div>
 ```
