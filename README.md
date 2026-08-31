@@ -90,33 +90,6 @@
 
 ---
 
-# 📊 PERFORMANCE OVERVIEW
-
-<div align="center">
-
-<!-- 🔥 upgraded visual balance -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ThantZaw21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThantZaw21&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ThantZaw21&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 ACTIVITY INSIGHTS
-
-<div align="center">
-
-<!-- 🌌 smoother graph theme -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ThantZaw21&theme=github-compact&hide_border=true"/>
-
-</div>
-
----
 
 # 🧩 CURRENT FOCUS
 
