@@ -1,112 +1,104 @@
-<div align="center">
+# THANT ZAW
+### Full-Stack Software Developer
 
-<!-- 🌌 PREMIUM HERO HEADER (UPGRADED VISUAL + DEPTH) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:050816,25:0f172a,50:1e3a8a,75:6366f1,100:8b5cf6&text=THANT%20ZAW&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=FULL-STACK%20SOFTWARE%20ENGINEER&descSize=18&descAlignY=62&animation=fadeIn"/>
+Building practical web applications with clean architecture, maintainable code, and thoughtful engineering.
 
-<!-- ⚡ MORE SMOOTH TYPING (better pacing + cleaner flow) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=850&color=60A5FA&center=true&vCenter=true&width=900&lines=Building+scalable+and+high-performance+web+systems;Clean+Architecture+%7C+System+Design+%7C+APIs+%7C+Performance;Laravel+%7C+React+%7C+Vue+%7C+.NET+Developer;Turning+ideas+into+production-ready+software" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1500&color=60A5FA&center=true&vCenter=true&width=650&lines=Backend+Development;Full-Stack+Web+Applications;RESTful+API+Design;Clean+Architecture+%26+System+Design)](https://git.io/typing-svg)
 
-<br/>
-
-<!-- 👁 VISITOR (clean glow style) -->
-<img src="https://komarev.com/ghpvc/?username=ThantZaw21&label=PROFILE+VIEWS&color=8b5cf6&style=flat-square"/>
-
-</div>
+<p align="center">
+  <a href="https://github.com/ThantZaw21">
+    <img src="https://komarev.com/ghpvc/?username=ThantZaw21&label=PROFILE+VIEWS&color=2563eb&style=flat-square" alt="Profile Views"/>
+  </a>
+</p>
 
 ---
 
-# 🚀 ABOUT ME
+## ABOUT
 
-> I build **real-world systems**, not just projects.
+I'm a software developer interested in building reliable, scalable, and maintainable web applications.
 
-<div align="center">
+My primary focus is backend development with **PHP and Laravel**, while also working with modern frontend technologies to build complete full-stack solutions.
 
-<!-- 🔥 upgraded visual energy -->
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="240"/>
+I enjoy understanding how systems work behind the interface — from database design and API architecture to authentication, authorization, and application performance.
 
-</div>
-
-- 🧠 Focused on scalable backend architecture  
-- ⚡ Strong in Laravel, React, Vue, .NET  
-- 🐳 Docker & modern DevOps workflows  
-- 🧩 Passionate about system design & clean code  
-- 📈 Always improving performance & structure  
+- Backend development and RESTful API architecture
+- Full-stack application development
+- Database design and optimization
+- Clean code, OOP, and SOLID principles
+- System architecture and maintainability
 
 ---
 
-# 🧠 WHAT I BUILD
+## TECHNICAL SKILLS
 
-<div align="center">
+**Backend Development**
 
-<!-- ⚡ slightly more dynamic feel -->
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,dotnet,nodejs" />
+</p>
 
-</div>
+**Frontend Development**
 
-### 💡 Core Expertise
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vue,tailwind" />
+</p>
 
-✔ Backend APIs (Laravel / .NET)  
-✔ Modern Frontend Systems (React / Vue)  
-✔ Admin Dashboards & Business Systems  
-✔ REST API Design & Integration  
-✔ Dockerized Development Environments  
-✔ Scalable Architecture & Clean Code Principles  
+**Database & Tools**
 
----
-
-# 🛠 TECH STACK
-
-<div align="center">
-
-<!-- ✨ improved spacing + perline adjustment -->
-<img src="https://skillicons.dev/icons?i=php,laravel,react,vue,dotnet,mysql,docker,git,github,vscode&perline=5" />
-
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,docker,git,github,vscode" />
+</p>
 
 ---
 
-# 💼 FEATURED WORK (REAL-WORLD FOCUS)
+## SELECTED PROJECTS
 
-<div align="center">
+### 01 — School Management System
+A web-based management platform designed to organize academic operations and administrative workflows.
 
-<!-- 🔥 slightly smoother visual gif -->
-<img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="230"/>
+**Technologies:** Laravel · PHP · MySQL
 
-</div>
+### 02 — Enterprise Dashboard
+A responsive dashboard interface integrated with RESTful APIs for structured data presentation and management.
 
-### 🏗 Engineering Projects
+**Technologies:** Vue.js · REST API
 
-🚀 **School Management System**  
-→ Laravel + MySQL + Role-based access + admin workflow system  
+### 03 — Dockerized API Platform
+An API development project exploring containerization and modular backend architecture.
 
-📊 **Enterprise Dashboard UI**  
-→ Vue + REST API + responsive data visualization system  
+**Technologies:** .NET · Docker
 
-🐳 **Dockerized API Platform**  
-→ .NET Microservices + container-based architecture  
+### 04 — Media Library Management System
+A modular PHP application designed to manage and organize digital media resources using MVC principles.
 
-📚 **Media Library Management System**  
-→ PHP MVC + clean modular architecture design  
+**Technologies:** PHP · MySQL · MVC
 
 ---
 
+## CURRENT FOCUS
 
-# 🧩 CURRENT FOCUS
+- Designing scalable backend architectures
+- Improving database structure and query performance
+- Building modern frontend applications
+- Developing secure and maintainable REST APIs
+- Exploring Docker and deployment workflows
 
-→ System Design & Scalable Architecture
-→ Backend Performance Optimization
-→ Modern Frontend UX/UI Systems
-→ Real-world Full-Stack Applications
-→ Cloud-ready Docker workflows
-# 🌌 FINAL SIGNATURE
+---
 
-<div align="center">
+## GITHUB ACTIVITY
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="90"/>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ThantZaw21&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=E5E7EB&include_all_commits=true" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThantZaw21&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E5E7EB" alt="Most Used Languages"/>
+</p>
 
-### “I don’t just write code — I design systems that scale.”
+<p align="center">
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ThantZaw21&hide_border=true&background=0D1117&ring=2563EB&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub Contribution Streak"/>
+</p>
 
-<br/>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:8b5cf6,100:050816"/>
-</div>
+<p align="center">
+  <strong>THANT ZAW</strong><br/>
+  <sub>Building with purpose. Engineering with discipline.</sub>
+</p>
